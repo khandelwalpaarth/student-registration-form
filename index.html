@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="form">
+            <h1 id="main">Student Registration Form</h1>
+            <br>
+            <form action="" method="get">
+                <label for="fname">First Name: </label><br>
+                <input type="text" name="name" id="fname">
+                <br><br>
+                <label for="lname">Last Name: </label><br>
+                <input type="text" name="name" id="lname">
+                <br><br>
+                <label for="mailid">Email ID: </label><br>
+                <input type="email" name="mailid" id="mailid">
+                <br><br>
+                <label for="passwd">Password: </label><br>
+                <input type="password" name="pass" id="passwd">
+                <br><br>
+                <label for="2passwd">Confirm Password: </label><br>
+                <input type="password" name="pass" id="2passwd">
+                <br><br>
+                <label for="contact">Contact: </label><br>
+                <input type="number" name="num" id="contact">
+                <br><br>
+                <div class="dropper">Gender: 
+                    <select class="opt">
+                        <option value="1">Male</option>
+                        <option value="2">Female</option>
+                        <option value="3">Prefer not to say</option>
+                    </select>
+                </div>
+                <p style="color: red;">*All Fields are required</p>
+                <br><br>
+                <button type="submit">Submit Form</button>
+            </form>
+        </div>
+    </body>
+</html>
